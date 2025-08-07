@@ -1,0 +1,24 @@
+openapi: 3.0.0
+info:
+  title: NDX Mock API
+  version: 1.0.0
+paths:
+  /ndx/division:
+    get:
+      summary: Get division data
+      parameters:
+        - in: query
+          name: id
+          schema:
+            type: string
+          required: true
+          description: Division ID
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              example:
+                id: kurunegala
+                name: Kurunegala Division
+                population: 1000000
